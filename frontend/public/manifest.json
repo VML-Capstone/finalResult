@@ -1,0 +1,21 @@
+{
+  "name": "늘봄 - 스마트 요양병원 시스템",
+  "short_name": "늘봄",
+  "description": "스마트 요양병원 모니터링 시스템",
+  "start_url": "/home",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

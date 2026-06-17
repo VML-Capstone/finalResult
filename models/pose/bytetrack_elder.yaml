@@ -1,0 +1,18 @@
+tracker_type: bytetrack
+
+# ── 요양원 CCTV 최적화 설정 ───────────────────────────────────────────────────
+#
+# 기본값 대비 변경점:
+#   track_buffer  30 → 150  : 5초 보존 (잠깐 가려짐·프레임 이탈 후 재진입 대응)
+#   match_thresh  0.8 → 0.7 : IoU 기준 완화 (앉기/일어서기 등 bbox 형태 변화 대응)
+#   track_low_thresh 0.1 → 0.05 : YOLO conf=0.45로 필터된 환경에서 2단계 재연결 여유 확보
+#
+# track_high_thresh / new_track_thresh 는 ultralytics가 YOLO conf 이후에 적용하므로
+# PERSON_CONF(0.45)보다 낮게 유지해야 ByteTrack 1단계 연결이 정상 작동한다.
+
+track_high_thresh: 0.20
+track_low_thresh: 0.05
+new_track_thresh: 0.20
+track_buffer: 150
+match_thresh: 0.70
+fuse_score: True

@@ -1,0 +1,74 @@
+# 1. 모든 파일을 무시하되 디렉토리 구조는 탐색 허용
+/*
+!/**/
+
+# 2. 주요 소스 코드 및 문서 허용
+!*.py
+!*.md
+!*.js
+!*.jsx
+!*.css
+!*.json
+!*.svg
+!*.html
+!*.sh
+!*.yml
+!*.yaml
+
+# 3. 모든 하위 디렉토리의 위 확장자들도 허용
+!**/*.py
+!**/*.md
+!**/*.js
+!**/*.jsx
+!**/*.css
+!**/*.json
+!**/*.svg
+!**/*.html
+!**/*.sh
+!**/*.yml
+!**/*.yaml
+
+# 4. 기타 필수 파일 허용
+!/requirements.txt
+!/nginx-antilia.conf
+!/frontend/
+!/.gitignore
+!/assets/
+
+# 5. 프론트엔드 및 빌드 관련 제외
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+
+# 6. 가중치 파일 및 모델 폴더 완전 제외
+*.pt
+*.h5
+*.ckpt
+*.bin
+*.param
+models/
+
+# 7. 영상 및 이미지 완전 제외 (단, public/assets 내 svg 등은 위에서 허용됨)
+*.mp4
+*.jpg
+*.png
+*.gif
+*.jpeg
+fall_clips/
+patient_photos/
+
+# 8. 기타 불필요한 파일 및 보안 정보
+*.log
+*.pyc
+__pycache__/
+.env
+ssl/
+face_db/
+test_results/
+.vscode/
+.idea/
+.DS_Store
+node_modules/
+build/
+dist/
